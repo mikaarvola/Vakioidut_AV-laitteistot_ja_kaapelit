@@ -6,10 +6,10 @@
 * CAT6a, 5m, musta. LV-SFTP6A05B, Lanview CAT6A S/FTP LSZH, HIGH-FLEX, SmartClick. 
 
 # HDMI-kaapelit (oletus)
-* HDMI, 1m, harmaa. PROHDMIHD1, High Speed HDMI 2.0 18Gbit w/ Ethernet. 4K@60Hz, HDCP 2.2, CEC, ARC.
-* HDMI, 2m, harmaa. PROHDMIHD2, High Speed HDMI 2.0 18Gbit w/ Ethernet. 4K@60Hz, HDCP 2.2, CEC, ARC.
-* HDMI, 3m, harmaa. PROHDMIHD3, High Speed HDMI 2.0 18Gbit w/ Ethernet. 4K@60Hz, HDCP 2.2, CEC, ARC.
-* HDMI, 5m, harmaa. PROHDMIHD5, High Speed HDMI 2.0 18Gbit w/ Ethernet. 4K@60Hz, HDCP 2.2, CEC, ARC.
+* HDMI, 1m, harmaa. PROHDMIHD1, Vivolink High Speed HDMI 2.0 18Gbit w/ Ethernet. 4K@60Hz, HDCP 2.2, CEC, ARC.
+* HDMI, 2m, harmaa. PROHDMIHD2, Vivolink High Speed HDMI 2.0 18Gbit w/ Ethernet. 4K@60Hz, HDCP 2.2, CEC, ARC.
+* HDMI, 3m, harmaa. PROHDMIHD3, Vivolink High Speed HDMI 2.0 18Gbit w/ Ethernet. 4K@60Hz, HDCP 2.2, CEC, ARC.
+* HDMI, 5m, harmaa. PROHDMIHD5, Vivolink High Speed HDMI 2.0 18Gbit w/ Ethernet. 4K@60Hz, HDCP 2.2, CEC, ARC.
 
 # XLR-kaapelit (oletus)
 * XLR, 1m, musta. XLRMF1, MicroConnect XLR M-F, 3-pol.
